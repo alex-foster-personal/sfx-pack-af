@@ -4,6 +4,8 @@ Started Tue 8 Sep 2026 as a private tool. This public copy was cleaned up and pu
 
 24 synthesized notification sounds and a local page for rating them in blind A/B pairs. It is for people who want their own alert sounds for scripts, coding agents or other tools, chosen by ear rather than by file name.
 
+![Walkthrough of the rating page with made-up ratings: two hidden sounds play, one is picked, both are scored, and the names of the approved sounds are revealed.](docs/demo.gif)
+
 ## Requirements
 
 - macOS or Linux (Windows has not been tried)

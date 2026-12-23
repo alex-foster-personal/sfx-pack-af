@@ -420,13 +420,14 @@ window.addEventListener("unhandledrejection", (e) => {
   S.minRatings = Math.min(...state.verdict.tallies.map((t) => t.ratings));
   S.schedule = buildSchedule(S.manifest);
   render();
-  $("foot-note").textContent =
-    `${S.manifest.candidates.length} candidates at ${S.manifest.rms_target_db} dBFS RMS, `
-    + `peak ceiling ${S.manifest.peak_ceiling_db} dBFS. Click anywhere to start audio.`;
+  const facts = `${S.manifest.candidates.length} candidates at ${S.manifest.rms_target_db} dBFS RMS, `
+    + `peak ceiling ${S.manifest.peak_ceiling_db} dBFS.`;
+  $("foot-note").textContent = `${facts} Click anywhere to start audio.`;
   // Browsers gate AudioContext on a gesture, so the first pair waits for one.
   const arm = () => {
     document.removeEventListener("click", arm);
     document.removeEventListener("keydown", arm);
+    $("foot-note").textContent = facts;
     // Only auto-play if the gesture was not itself an answer, otherwise the
     // arming click would talk over the sound its own handler just started.
     if (S.idx === 0 && S.step === "ab") playPair();
