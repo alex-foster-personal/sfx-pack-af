@@ -1,0 +1,224 @@
+{
+  "sample_rate": 44100,
+  "bit_depth": 16,
+  "rms_target_db": -18.0,
+  "peak_ceiling_db": -1.0,
+  "candidates": [
+    {
+      "slug": "fm-bell-cluster-up",
+      "category": "done",
+      "duration_s": 1.4,
+      "rms_db": -18.0,
+      "peak_db": -4.54,
+      "shaper_drive": 0.0,
+      "recipe": "three inharmonic FM bell voices (ratio 1.414) staggered upward, 110 ms apart"
+    },
+    {
+      "slug": "marimba-triad-desc",
+      "category": "done",
+      "duration_s": 0.95,
+      "rms_db": -18.0,
+      "peak_db": -2.49,
+      "shaper_drive": 0.0,
+      "recipe": "descending marimba triad C6-A5-F5, sine body plus 4th partial, pitch-drop attack"
+    },
+    {
+      "slug": "glass-ping-long",
+      "category": "done",
+      "duration_s": 2.0,
+      "rms_db": -18.0,
+      "peak_db": -1.0,
+      "shaper_drive": 0.403,
+      "recipe": "free-bar mode ratios 1 / 2.76 / 5.40 / 8.93 on 1180 Hz with a 1.3 s decay"
+    },
+    {
+      "slug": "reverse-cymbal-pluck",
+      "category": "done",
+      "duration_s": 1.35,
+      "rms_db": -18.0,
+      "peak_db": -1.0,
+      "shaper_drive": 1.683,
+      "recipe": "rising bandpass-swept noise swell 600-7000 Hz landing on a Karplus-Strong D5 pluck"
+    },
+    {
+      "slug": "bit8-arp-up",
+      "category": "done",
+      "duration_s": 0.72,
+      "rms_db": -18.0,
+      "peak_db": -13.61,
+      "shaper_drive": 0.0,
+      "recipe": "25 percent duty square arpeggio, six steps of a C major ninth at 105 ms"
+    },
+    {
+      "slug": "granular-chirp-bloom",
+      "category": "done",
+      "duration_s": 1.1,
+      "rms_db": -18.0,
+      "peak_db": -8.59,
+      "shaper_drive": 0.0,
+      "recipe": "48 hann-windowed 14 ms sine chirps drawn from a widening pentatonic set"
+    },
+    {
+      "slug": "noise-swoosh-tail",
+      "category": "attention",
+      "duration_s": 0.92,
+      "rms_db": -18.0,
+      "peak_db": -1.32,
+      "shaper_drive": 0.0,
+      "recipe": "bandpass noise swoosh sweeping 320-6200 Hz into a pitched A5 plus octave tail"
+    },
+    {
+      "slug": "detuned-saw-stab",
+      "category": "attention",
+      "duration_s": 0.48,
+      "rms_db": -18.0,
+      "peak_db": -5.29,
+      "shaper_drive": 0.0,
+      "recipe": "three saws at A3 detuned plus and minus 9 cents through a fast lowpass envelope"
+    },
+    {
+      "slug": "wood-block-triple",
+      "category": "attention",
+      "duration_s": 0.62,
+      "rms_db": -18.0,
+      "peak_db": -1.0,
+      "shaper_drive": 0.971,
+      "recipe": "three noise-transient woodblocks at 1620 / 1620 / 2160 Hz in a clave-like gap"
+    },
+    {
+      "slug": "pitch-bend-blip",
+      "category": "attention",
+      "duration_s": 0.46,
+      "rms_db": -18.0,
+      "peak_db": -7.05,
+      "shaper_drive": 0.0,
+      "recipe": "two blips whose pitch bends 700 Hz upward by 110 percent, second 25 percent higher"
+    },
+    {
+      "slug": "fm-knock-double",
+      "category": "attention",
+      "duration_s": 0.52,
+      "rms_db": -18.0,
+      "peak_db": -4.86,
+      "shaper_drive": 0.0,
+      "recipe": "FM knock, carrier 168 Hz ratio 3.17, index decaying in 12 ms, struck twice"
+    },
+    {
+      "slug": "harmonic-shimmer-tap",
+      "category": "attention",
+      "duration_s": 0.8,
+      "rms_db": -18.0,
+      "peak_db": -4.03,
+      "shaper_drive": 0.0,
+      "recipe": "odd-harmonic tap on 1480 Hz with a 41 Hz amplitude shimmer on the octave"
+    },
+    {
+      "slug": "wrong-buzzer-square",
+      "category": "error",
+      "duration_s": 0.82,
+      "rms_db": -18.0,
+      "peak_db": -11.62,
+      "shaper_drive": 0.0,
+      "recipe": "game-show wrong buzzer, 178 and 186 Hz squares beating, gated twice"
+    },
+    {
+      "slug": "desc-minor-second",
+      "category": "error",
+      "duration_s": 0.75,
+      "rms_db": -18.0,
+      "peak_db": -4.76,
+      "shaper_drive": 0.0,
+      "recipe": "A4 into G sharp 4, detuned saw pair under a 1500 Hz lowpass, overlapping"
+    },
+    {
+      "slug": "bitcrush-thud",
+      "category": "error",
+      "duration_s": 0.52,
+      "rms_db": -18.0,
+      "peak_db": -6.85,
+      "shaper_drive": 0.0,
+      "recipe": "254 Hz to 44 Hz pitch drop, 4-bit quantized and sample-held by 9"
+    },
+    {
+      "slug": "ring-mod-growl",
+      "category": "error",
+      "duration_s": 0.9,
+      "rms_db": -18.0,
+      "peak_db": -5.78,
+      "shaper_drive": 0.0,
+      "recipe": "92 Hz saw ring-modulated by a 137 Hz carrier wobbling at 5.5 Hz"
+    },
+    {
+      "slug": "broken-glass-cluster",
+      "category": "error",
+      "duration_s": 0.82,
+      "rms_db": -18.0,
+      "peak_db": -1.0,
+      "shaper_drive": 1.765,
+      "recipe": "seven inharmonic partials on 940 Hz with staggered micro-onsets and short decays"
+    },
+    {
+      "slug": "neg-arp-down",
+      "category": "error",
+      "duration_s": 0.65,
+      "rms_db": -18.0,
+      "peak_db": -9.94,
+      "shaper_drive": 0.0,
+      "recipe": "descending square arpeggio with a tritone stacked on each step, 115 ms apart"
+    },
+    {
+      "slug": "two-tone-siren",
+      "category": "alarm",
+      "duration_s": 1.65,
+      "rms_db": -18.0,
+      "peak_db": -15.66,
+      "shaper_drive": 0.0,
+      "recipe": "A5 against E5 alternating every 260 ms with a portamento lead-in, six tones"
+    },
+    {
+      "slug": "klaxon",
+      "category": "alarm",
+      "duration_s": 1.5,
+      "rms_db": -18.0,
+      "peak_db": -8.97,
+      "shaper_drive": 0.0,
+      "recipe": "318 Hz saw stack with a 6.5 Hz pitch wobble, amplitude-chopped at 3.2 Hz"
+    },
+    {
+      "slug": "warble-siren-fast",
+      "category": "alarm",
+      "duration_s": 1.4,
+      "rms_db": -18.0,
+      "peak_db": -13.76,
+      "shaper_drive": 0.0,
+      "recipe": "1240 Hz sine warbling plus and minus 360 Hz at 8.5 Hz over a sub square"
+    },
+    {
+      "slug": "air-horn-stab",
+      "category": "alarm",
+      "duration_s": 1.0,
+      "rms_db": -18.0,
+      "peak_db": -6.6,
+      "shaper_drive": 0.0,
+      "recipe": "dissonant saw stack B flat 3 / C sharp 4 / E flat 4, 45 ms attack, filter opening"
+    },
+    {
+      "slug": "pulse-alarm-triplet",
+      "category": "alarm",
+      "duration_s": 1.2,
+      "rms_db": -18.0,
+      "peak_db": -12.33,
+      "shaper_drive": 0.0,
+      "recipe": "two triplets of 100 ms C6 square bursts with the octave stacked on top"
+    },
+    {
+      "slug": "rising-alert-sweep",
+      "category": "alarm",
+      "duration_s": 1.8,
+      "rms_db": -18.0,
+      "peak_db": -14.99,
+      "shaper_drive": 0.0,
+      "recipe": "three exponential 520-2600 Hz saw-plus-sine sweeps, 580 ms apart"
+    }
+  ]
+}
